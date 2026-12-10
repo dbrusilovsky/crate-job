@@ -1,0 +1,10 @@
+{
+	"autodeskProduct": "Fusion360",
+	"type": "script",
+	"author": "",
+	"description": {
+		"": "Generates a CNC-cut plywood Art Nouveau open-top box (assembled or flat-sheet layout)."
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}

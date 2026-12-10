@@ -1,0 +1,10 @@
+{
+	"autodeskProduct": "Fusion360",
+	"type": "script",
+	"author": "",
+	"description": {
+		"": "3" x 3" joint test box using the NouveauBox crate joints (assembled or flat-sheet layout)."
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}
